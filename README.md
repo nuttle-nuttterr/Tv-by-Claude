@@ -10,8 +10,8 @@
 ✓ Retry logic (2 attempts per stream)  
 
 **Total live channels:** 410  
-**Last updated:** 2026-12-06 14:54:56 UTC  
-**Validation time:** 180.8s
+**Last updated:** 2026-12-06 23:47:20 UTC  
+**Validation time:** 181.7s
 
 ## Playlist URL
 ```
@@ -33,9 +33,9 @@ https://raw.githubusercontent.com/nuttle-nuttterr/Tv-by-Claude/main/master_playl
 | English National News | 3 |
 | English International News | 4 |
 | English Business News | 2 |
-| English Infotainment | 4 |
+| English Infotainment | 5 |
 | English Lifestyle & Travel | 2 |
 | English Kids | 2 |
-| Local Channels | 6 |
-| Tamil Local Channels | 345 |
+| Local Channels | 7 |
+| Tamil Local Channels | 343 |
 | Tamil IPTV Channels | 13 |

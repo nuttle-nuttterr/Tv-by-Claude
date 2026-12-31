@@ -9,9 +9,9 @@
 ✓ Concurrent validation (25 parallel workers)  
 ✓ Retry logic (2 attempts per stream)  
 
-**Total live channels:** 424  
-**Last updated:** 2026-12-31 13:42:04 UTC  
-**Validation time:** 180.0s
+**Total live channels:** 413  
+**Last updated:** 2026-12-31 22:59:24 UTC  
+**Validation time:** 178.1s
 
 ## Playlist URL
 ```
@@ -37,5 +37,5 @@ https://raw.githubusercontent.com/nuttle-nuttterr/Tv-by-Claude/main/master_playl
 | English Lifestyle & Travel | 2 |
 | English Kids | 3 |
 | Local Channels | 7 |
-| Tamil Local Channels | 360 |
+| Tamil Local Channels | 349 |
 | Tamil IPTV Channels | 13 |

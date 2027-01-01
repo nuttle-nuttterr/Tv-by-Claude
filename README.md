@@ -9,9 +9,9 @@
 ✓ Concurrent validation (25 parallel workers)  
 ✓ Retry logic (2 attempts per stream)  
 
-**Total live channels:** 425  
-**Last updated:** 2027-01-01 14:12:03 UTC  
-**Validation time:** 177.5s
+**Total live channels:** 397  
+**Last updated:** 2027-01-01 23:02:24 UTC  
+**Validation time:** 182.9s
 
 ## Playlist URL
 ```
@@ -28,14 +28,14 @@ https://raw.githubusercontent.com/nuttle-nuttterr/Tv-by-Claude/main/master_playl
 | Tamil Music | 2 |
 | Tamil Spiritual & Devotional | 6 |
 | Sports | 4 |
-| English GEC | 3 |
+| English GEC | 2 |
 | English Movies | 3 |
 | English National News | 3 |
 | English International News | 4 |
 | English Business News | 2 |
-| English Infotainment | 5 |
+| English Infotainment | 4 |
 | English Lifestyle & Travel | 2 |
 | English Kids | 3 |
-| Local Channels | 6 |
-| Tamil Local Channels | 360 |
+| Local Channels | 7 |
+| Tamil Local Channels | 333 |
 | Tamil IPTV Channels | 13 |
